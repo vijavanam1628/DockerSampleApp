@@ -40,10 +40,10 @@ env:
 
   # Docker configuration
   # Location of the Dockerfile in the GitHub repository
-  DOCKERFILE_PATH: ./ProductManagementApi/Dockerfile
+  DOCKERFILE_PATH: ./DockerSampleApp/Dockerfile
 
   # Folder containing the files Docker can use while building the image
-  BUILD_CONTEXT: ./ProductManagementApi
+  BUILD_CONTEXT: ./DockerSampleApp
 
 jobs:
   build-and-push:
