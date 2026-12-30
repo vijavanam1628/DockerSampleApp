@@ -8,7 +8,7 @@ on:
   # Run automatically whenever code is pushed to the main branch
   push:
     branches:
-      - main
+      - master
 
   # Also allow the workflow to be started manually from the GitHub Actions page
   workflow_dispatch:
