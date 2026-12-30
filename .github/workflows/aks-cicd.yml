@@ -33,7 +33,7 @@ env:
   BUILD_CONTEXT: .
 
   # Azure Kubernetes Service settings
-  AKS_RESOURCE_GROUP: ${{ vars.AKS_RESOURCE_GROUP }}
+  AKS_RESOURCE_GROUP: ${{ vars.ACR_RESOURCE_GROUP }}
   AKS_CLUSTER_NAME: ${{ vars.AKS_CLUSTER_NAME }}
 
   # Kubernetes resource settings
