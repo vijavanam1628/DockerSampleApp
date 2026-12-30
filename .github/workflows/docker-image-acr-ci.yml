@@ -40,8 +40,8 @@ env:
 
   # Docker configuration
   # Location of the Dockerfile in the GitHub repository
-  DOCKERFILE_PATH: ./DockerSampleApp/Dockerfile
-
+  DOCKERFILE_PATH: ./Dockerfile
+  
   # Folder containing the files Docker can use while building the image
   BUILD_CONTEXT: .
 
