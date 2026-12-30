@@ -43,7 +43,7 @@ env:
   DOCKERFILE_PATH: ./DockerSampleApp/Dockerfile
 
   # Folder containing the files Docker can use while building the image
-  BUILD_CONTEXT: ./DockerSampleApp
+  BUILD_CONTEXT: .
 
 jobs:
   build-and-push:
